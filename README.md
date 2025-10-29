@@ -16,13 +16,13 @@ L’entreprise fictive étudiée cherche à :
 ## 🖼️ Aperçu du rapport Power BI
 
 ### Page 1 — Vue globale
-![Vue globale du tableau de bord](powerbi\screenshots\vue_globale.PNG)
+![Vue globale du tableau de bord](powerbi/screenshots/vue_globale.PNG) 
 
 ### Page 2 — Produits
-![Analyse produits](powerbi\screenshots\page_produits.PNG)
+![Analyse produits](powerbi/screenshots/page_produits.PNG)
 
 ### Page 3 — Commerciaux
-![Performance des commerciaux](powerbi\screenshots\page_commerciaux.PNG)
+![Performance des commerciaux](powerbi/screenshots/page_commerciaux.PNG)
 
 
 
