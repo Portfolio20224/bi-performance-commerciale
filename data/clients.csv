@@ -1,0 +1,11 @@
+client_id,nom_client,region,secteur
+C001,Alpha Tech,Île-de-France,Informatique
+C002,Beta Solutions,Auvergne-Rhône-Alpes,Distribution
+C003,Delta Entreprise,Occitanie,Industrie
+C004,Omega Consulting,Bretagne,Services
+C005,Nova Systems,Hauts-de-France,Éducation
+C006,Epsilon Group,PACA,Industrie
+C007,Sigma Retail,Nouvelle-Aquitaine,Commerce
+C008,Horizon Digital,Grand Est,Informatique
+C009,Vega Market,Normandie,Commerce
+C010,Atlas Formation,Bourgogne-Franche-Comté,Éducation

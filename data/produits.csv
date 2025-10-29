@@ -1,0 +1,11 @@
+product_id,nom,categorie,prix_unitaire
+P001,Clavier sans fil,Accessoires PC,35.9
+P002,Souris optique,Accessoires PC,19.5
+P003,Écran 27 pouces,Moniteurs,210.0
+P004,PC Portable Pro,Ordinateurs,950.0
+P005,Casque audio BT,Audio,89.9
+P006,Imprimante laser,Périphériques,175.0
+P007,Disque SSD 1To,Stockage,110.0
+P008,Webcam HD,Accessoires PC,49.9
+P009,Routeur Wi-Fi 6,Réseau,130.0
+P010,Station Dock USB-C,Périphériques,85.0
